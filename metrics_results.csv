@@ -1,0 +1,17 @@
+metric,name,snapshot,value,thr_chat,pass_chat,thr_audit,pass_audit
+M1,Повнота (Completeness),2026-11-01,0.8679,0.95,False,0.99,False
+M2,Точність (Accuracy),2026-11-01,0.7133,0.85,False,0.95,False
+M3,Несуперечність (Consistency),2026-11-01,0.85,0.9,False,0.98,False
+M4,Актуальність (Timeliness),2026-11-01,0.5789,0.9,False,0.7,False
+M5,Унікальність (Uniqueness),2026-11-01,0.9524,0.95,True,0.99,False
+M6,Валідність (Validity),2026-11-01,0.9568,0.97,False,0.99,False
+M7,Покриття мережею (Coverage),2026-11-01,0.8483,0.9,False,0.8,True
+M8,Використання (Usage),2026-11-01,0.55,0.5,True,0.2,True
+M1,Повнота (Completeness),2026-12-01,0.9132,0.95,False,0.99,False
+M2,Точність (Accuracy),2026-12-01,0.8438,0.85,False,0.95,False
+M3,Несуперечність (Consistency),2026-12-01,1.0,0.9,True,0.98,True
+M4,Актуальність (Timeliness),2026-12-01,0.8812,0.9,False,0.7,True
+M5,Унікальність (Uniqueness),2026-12-01,1.0,0.95,True,0.99,True
+M6,Валідність (Validity),2026-12-01,0.9995,0.97,True,0.99,True
+M7,Покриття мережею (Coverage),2026-12-01,0.9951,0.9,True,0.8,True
+M8,Використання (Usage),2026-12-01,0.95,0.5,True,0.2,True
